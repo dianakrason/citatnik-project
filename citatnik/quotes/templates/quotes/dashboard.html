@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Статистика</title>
+</head>
+<body>
+    <h1>📊 Статистика посещений</h1>
+    
+    <a href="/">← На главную</a>
+    
+    <h2>Всего просмотров: {{ total_views }}</h2>
+    
+    <h3>Время посещений:</h3>
+    <ul>
+        <li>Утро (6:00-12:00): {{ time_stats.утро }}</li>
+        <li>День (12:00-18:00): {{ time_stats.день }}</li>
+        <li>Вечер (18:00-24:00): {{ time_stats.вечер }}</li>
+        <li>Ночь (0:00-6:00): {{ time_stats.ночь }}</li>
+    </ul>
+</body>
+</html>
